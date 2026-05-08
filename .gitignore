@@ -1,0 +1,22 @@
+# Splunk app build artifacts
+*.tar.gz
+*.tgz
+*.spl
+*.zip
+
+# User-specific overrides (must NOT be committed)
+local/
+local.meta
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Splunk runtime
+*.pid
+*.log
+metadata/local.meta
